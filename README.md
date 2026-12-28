@@ -13,6 +13,13 @@ Từ bản 0.3.0, Studio tự báo khi có bản mới; bấm `Cập nhật` là
 
 ## Lịch sử phiên bản
 
+### 0.3.2 (2026-12-28)
+
+- **Nút `Kiểm tra cập nhật`** ở trang chính, và trang `Cài đặt` mới có số phiên bản đang dùng.
+- **Biết khi nào trợ lý bận:** khung chat ghi trợ lý đang làm gì và đã chạy bao lâu. Vẫn nhắn được lúc trợ lý bận, Studio gửi khi trợ lý xong. Khi đề xuất đã sẵn sàng mà trợ lý im lặng 20 giây, Studio tự kết thúc lượt để bạn nhắn tiếp.
+- **Theo dõi trong cửa sổ đen:** mỗi thao tác, lượt trợ lý, node và lỗi có một dòng kèm giờ. Không ghi nội dung tin nhắn, mật khẩu hay khóa API.
+- **Sửa lỗi xóa dự án trên Windows:** xóa được cả khi trợ lý Claude đang trả lời. Nếu một chương trình khác đang mở thư mục dự án, Studio nói rõ cần đóng gì.
+
 ### 0.3.1 (2026-12-28)
 
 - **Google Flow và muse.ai trong bản cài:** thêm ở `AI Client`, bấm `Mở cửa sổ đăng nhập` và đăng nhập một lần. Cần có Google Chrome (trên Windows dùng được cả Edge). Google Flow trừ credit trong tài khoản của bạn.
