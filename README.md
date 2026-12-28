@@ -13,6 +13,11 @@ Từ bản 0.3.0, Studio tự báo khi có bản mới; bấm `Cập nhật` là
 
 ## Lịch sử phiên bản
 
+### 0.3.3 (2026-12-29)
+
+- **Sửa trợ lý Antigravity (`agy`):** trước đây nó không biết cách dùng công cụ của Studio, gọi sai liên tục rồi dừng mà không tạo được gì. Giờ nó tạo tab, prompt và node như các trợ lý khác.
+- Khi một trợ lý bất kỳ gọi sai công cụ, Studio gửi lại ngay cách gọi đúng để nó tự sửa.
+
 ### 0.3.2 (2026-12-28)
 
 - **Nút `Kiểm tra cập nhật`** ở trang chính, và trang `Cài đặt` mới có số phiên bản đang dùng.
