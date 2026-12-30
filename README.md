@@ -1,6 +1,6 @@
 # Make Video Flow Studio
 
-Ứng dụng chạy trên máy của bạn để dựng video với trợ lý AI. Dùng trong trình duyệt, trên Windows 10/11 và Linux 64-bit.
+Ứng dụng chạy trên máy của bạn để dựng video với trợ lý AI. Chạy trên Windows 10/11 (cửa sổ riêng) và Linux 64-bit (trong trình duyệt).
 
 ## Tải về
 
@@ -12,6 +12,15 @@ Mở [bản mới nhất](https://github.com/vnsunny-dev/make-video-flow-release
 Từ bản 0.3.0, Studio tự báo khi có bản mới; bấm `Cập nhật` là xong.
 
 ## Lịch sử phiên bản
+
+### 0.4.1 (2026-12-30)
+
+- **Cửa sổ riêng trên Windows:** Studio mở trong cửa sổ của nó, không còn cửa sổ đen. Đóng cửa sổ là tắt Studio; đang tạo ảnh hoặc video thì Studio hỏi trước. Cập nhật từ 0.4.0, lần chạy đầu tiên vẫn còn cửa sổ đen: đóng rồi mở lại một lần là hết.
+- **Nhật ký và thoát:** `Cài đặt > Nhật ký` cho xem việc Studio đã làm và các lỗi, lưu ra tệp để gửi khi cần hỗ trợ. `Thoát Studio` tắt hẳn chương trình.
+- **Dàn ý bên cạnh phim:** nút `Dàn ý` mở thanh bên phải sơ đồ, đọc như một câu chuyện và sửa ngay tại chỗ. Bấm một khối để tới cảnh của nó, chọn một cảnh để thấy khối của nó.
+- **10 câu chuyện viết sẵn:** mỗi loại phim có hai câu chuyện đủ nội dung, chọn rồi sửa theo ý bạn.
+- **Google Flow:** node hiện từng bước đang làm. Bước nào bị kẹt thì dừng, báo rõ tên bước và lưu lại ảnh màn hình, không còn đứng im ở trang chủ.
+- Nút hoàn tác đề xuất dài không còn làm khung chat phình ra.
 
 ### 0.4.0 (2026-12-30)
 
