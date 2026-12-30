@@ -13,6 +13,12 @@ Từ bản 0.3.0, Studio tự báo khi có bản mới; bấm `Cập nhật` là
 
 ## Lịch sử phiên bản
 
+### 0.3.4 (2026-12-30)
+
+- **Mở nhiều tab Studio cùng lúc:** trước đây chỉ cần hai tab trình duyệt là tin nhắn cho trợ lý và mọi thao tác khác bị kẹt, không báo lỗi. Giờ mỗi tab đều dùng được.
+- Khi mất kết nối với Studio, khung chat báo đúng như vậy và tự nối lại, không còn hiện `Trợ lý đang bận`.
+- **Đăng nhập Google Flow:** cửa sổ đăng nhập giờ là Chrome bình thường, để Google không báo `This browser or app may not be secure`. Đăng nhập xong hãy đóng cửa sổ đó; Studio tự mở lại khi cần tạo.
+
 ### 0.3.3 (2026-12-29)
 
 - **Sửa trợ lý Antigravity (`agy`):** trước đây nó không biết cách dùng công cụ của Studio, gọi sai liên tục rồi dừng mà không tạo được gì. Giờ nó tạo tab, prompt và node như các trợ lý khác.
