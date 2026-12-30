@@ -13,6 +13,13 @@ Từ bản 0.3.0, Studio tự báo khi có bản mới; bấm `Cập nhật` là
 
 ## Lịch sử phiên bản
 
+### 0.4.0 (2026-12-30)
+
+- **Dàn ý:** nút `Dàn ý` ở thanh trên cùng giúp phác phim bằng các khối ghép tự do, trước khi viết cảnh. Có mẫu sẵn cho năm thể loại, lấy khung từ nguồn chuyên nghiệp, hoặc dựng từ đầu. Mỗi khối có `Nâng cao` cho cảm xúc, máy quay, ánh sáng, giọng và nhạc. Dàn ý vừa ý thì lưu thành `Mẫu của tôi`.
+- **Trợ lý làm theo dàn ý:** trợ lý viết dàn ý từ ý tưởng của bạn, rồi viết thành cảnh theo từng khối. Sửa một khối thì chỉ viết lại cảnh của khối đó, các cảnh khác giữ nguyên và không phải tạo lại. Duyệt rồi vẫn hoàn tác được.
+- **Cảnh nối liền:** node mới `Khung cuối` lấy khung hình cuối của video trước làm ảnh đầu của video sau, để động tác chạy tiếp mà không cắt cảnh. Việc lấy khung và ghép chạy trên máy, không tốn credit.
+- **Thư viện nhân vật và bối cảnh:** dùng bộ có sẵn hoặc lưu nhân vật, bối cảnh của bạn để dùng lại ở dự án khác. Trong khung chat, gõ `@` để chọn từ thư viện.
+
 ### 0.3.4 (2026-12-30)
 
 - **Mở nhiều tab Studio cùng lúc:** trước đây chỉ cần hai tab trình duyệt là tin nhắn cho trợ lý và mọi thao tác khác bị kẹt, không báo lỗi. Giờ mỗi tab đều dùng được.
