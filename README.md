@@ -13,6 +13,15 @@ Từ bản 0.3.0, Studio tự báo khi có bản mới; bấm `Cập nhật` là
 
 ## Lịch sử phiên bản
 
+### 0.5.0 (2027-01-01)
+
+- **Phim dọc 9:16:** nút `16:9` trên thanh công cụ đổi cả dự án sang khung dọc cho Shorts, Reels và TikTok. Ảnh, video và phim được tạo đúng khung dọc, không còn nền mờ hai đầu; phụ đề nằm trên vùng nút bấm. Trợ lý cũng làm được khi bạn nhắn "làm phim dọc". Đổi khung thì ảnh và video phải tạo lại, Studio hỏi trước; đổi về khung cũ thì dùng lại kết quả cũ.
+- **Bộ ảnh nhân vật:** từ một ảnh tham chiếu, nút `Bộ ảnh nhân vật…` tạo thêm ảnh cận mặt, toàn thân, góc nghiêng và sau lưng để giữ nhân vật giống nhau giữa các cảnh.
+- **Giữ nhân vật và bối cảnh tốt hơn:** Studio nói rõ cho mô hình ảnh nào là nhân vật, ảnh nào là bối cảnh. Công cụ CLI và muse.ai giờ nhận cả mô tả ngoại hình.
+- **Phim nghe và nhìn tốt hơn:** mọi phim có cùng độ lớn âm thanh, không còn tiếng tách ở chỗ nối cảnh, bản Hoàn thiện nét hơn. Phim đã dựng sẽ được dựng lại một lần trên máy; ảnh và video giữ nguyên, không tốn credit.
+- **Trợ lý viết cảnh hay hơn:** mở đầu giữa hành động, chuyển động có hệ quả, khung hình có chiều sâu.
+- **Xuất bản dọc** từ phim ngang đã dựng, trong cửa sổ `Xem trước video`.
+
 ### 0.4.1 (2026-12-30)
 
 - **Cửa sổ riêng trên Windows:** Studio mở trong cửa sổ của nó, không còn cửa sổ đen. Đóng cửa sổ là tắt Studio; đang tạo ảnh hoặc video thì Studio hỏi trước. Cập nhật từ 0.4.0, lần chạy đầu tiên vẫn còn cửa sổ đen: đóng rồi mở lại một lần là hết.
